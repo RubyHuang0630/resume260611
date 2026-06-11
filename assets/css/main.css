@@ -329,32 +329,45 @@ input, select, textarea {
 
 /* Small refinements */
 .resume #header { padding: 20px 0; }
-.resume #header-wrapper { padding: 1.5em 0; background: none; }
+.resume #header-wrapper { position: relative; padding: 1.5em 1.5em 1.5em 1.5em; background: none; }
 .resume #logo {
-	position: static;
-	width: auto;
-	margin: 0 0 8px 0;
-	left: auto;
+    position: static;
+    width: auto;
+    margin: 0;
+    left: auto;
+    display: inline-block;
 }
 .resume #logo a {
-	color: #2b2b2b;
-	font-weight: 700;
-	background: transparent;
-	border: none;
-	height: auto;
-	line-height: normal;
-	letter-spacing: 1px;
-	display: inline-block;
+    color: #2b2b2b;
+    font-weight: 700;
+    background: transparent;
+    border: none;
+    height: auto;
+    line-height: normal;
+    letter-spacing: 1px;
+    display: inline-block;
 }
-
-
-		@media screen and (max-width: 820px) {
-
-			.container {
-				width: 100%;
-			}
-
-		}
+.resume #nav {
+    display: none;
+}
+.resume #navButton {
+    display: block;
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: auto;
+    height: auto;
+    z-index: 10001;
+}
+.resume #navButton .toggle:before {
+    background: rgba(108, 92, 231, 0.15);
+    border-radius: 0.35em;
+    color: #6c5ce7;
+    width: 3.5rem;
+    left: auto;
+    right: 0;
+    margin-left: 0;
+}
 
 		@media screen and (max-width: 736px) {
 
